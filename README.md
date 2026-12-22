@@ -1,0 +1,1 @@
+A collection of Machine Learning projects using Python, Pandas, NumPy and Scikit-learn. Includes Heart Disease Prediction and SMS Spam Detection, covering data preprocessing, exploratory data analysis, model training and evaluation.
